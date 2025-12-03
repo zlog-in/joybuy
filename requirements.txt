@@ -1,0 +1,6 @@
+pandas==2.3.3
+openpyxl==3.1.5
+requests==2.32.5
+beautifulsoup4==4.14.2
+selenium==4.38.0
+webdriver-manager==4.0.2
